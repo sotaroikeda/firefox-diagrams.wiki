@@ -2,6 +2,6 @@ Followings are diagrams that I wrote to complement my understanding of Firefox. 
 
 ## dom
 * camera
-  * nsMediaOmxDecoder FirefoxOS 1.1(gonk)
+  * nsMediaOmxDecoder (Firefox OS 1.1 gonk)
 
 ## media
