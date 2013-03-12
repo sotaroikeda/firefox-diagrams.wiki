@@ -1,0 +1,1 @@
+Followings are diagrams that I wrote to complement understanding of Firefox. Right now all diagrams are about Firefox OS(gonk).
