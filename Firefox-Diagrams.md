@@ -2,7 +2,7 @@ Followings are diagrams that I wrote to complement my understanding of Firefox. 
 
 ## dom
 * audiochannel
-  * [AudioChannelService(Firefox OS 1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf?raw=true)
+  * [AudioChannelService(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf?raw=true)
 * camera
   * camera(Firefox OS 1.1 gonk)
   * camera (Firefox OS 1.01 gonk)
