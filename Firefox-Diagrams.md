@@ -12,5 +12,5 @@ Followings are diagrams that I wrote to complement my understanding of Firefox. 
 
 ## media
 * content/media/omx
-  * nsMediaOmxDecoder (Firefox OS 1.1 gonk)
-  * nsMediaOmxDecoder (Firefox OS 1.01 gonk)
+  * [nsMediaOmxDecoder(Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
+  * [nsMediaOmxDecoder(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
