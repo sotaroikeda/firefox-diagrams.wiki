@@ -1,4 +1,4 @@
-Followings are diagrams that I wrote to complement my understanding of Firefox. Right now all diagrams are about Firefox OS(gonk).
+Followings are diagrams that I wrote to complement my memory. Right now all diagrams are about Firefox OS(gonk).
 
 ## dom
 * audiochannel
@@ -8,7 +8,7 @@ Followings are diagrams that I wrote to complement my understanding of Firefox. 
   * [camera(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_01.pdf?raw=true)
   * [DOMCameraPreview(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf?raw=true)
 * screen
-  * [screen(Firefox OS 1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
+  * [screen(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
 
 ## media
 * content/media/omx
