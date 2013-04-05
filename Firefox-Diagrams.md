@@ -2,9 +2,9 @@ Followings are diagrams that I wrote to complement my memory. Right now all diag
 
 ## overview
 * Firefox OS
-  * [Software module structure(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
+  * [Platform software module structure(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
 * Android (for comparison)
-  * [Software module structure(Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
+  * [Platform software module structure(Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
 
 ## dom
 * audiochannel
