@@ -1,8 +1,9 @@
 Followings are diagrams that I wrote to complement my memory. Right now almost all diagrams are about Firefox OS(gonk).
 
 ## overview
-* Architecture overview
+* Architecture
   * [Architecture overview(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf?raw=true)
+* Application internal
   * [Application internal overview(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf?raw=true)
 * Platform software module structure
   * [Platform software module structure(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
