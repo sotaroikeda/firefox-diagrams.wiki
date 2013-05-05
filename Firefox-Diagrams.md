@@ -2,28 +2,28 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## overview
 * Architecture
-  * [Architecture overview(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf?raw=true)
+  * [Architecture overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf?raw=true)
 * Application internal
-  * [Application internal overview(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf?raw=true)
+  * [Application internal overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf?raw=true)
 * Platform software module structure
-  * [Platform software module structure(Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
+  * [Platform software module structure (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
 * Android (for comparison)
-  * [Platform software module structure(Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
+  * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
 
 ## dom
 * audiochannel
-  * [AudioChannelService(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf?raw=true)
+  * [AudioChannelService (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf?raw=true)
 * camera
-  * [camera(Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_1.pdf?raw=true)
-  * [camera(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_01.pdf?raw=true)
-  * [DOMCameraPreview(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf?raw=true)
-  * [DOMCameraPreview(Firefox OS v1.00 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_00.pdf?raw=true)
+  * [camera (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_1.pdf?raw=true)
+  * [camera (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_01.pdf?raw=true)
+  * [DOMCameraPreview (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf?raw=true)
+  * [DOMCameraPreview (Firefox OS v1.00 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_00.pdf?raw=true)
 * screen
-  * [screen(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
+  * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
 
 ## media
 * content/media/omx
-  * [nsMediaOmxDecoder(Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
-  * [nsMediaOmxDecoder(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
+  * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
+  * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
 * content/media
-  * [ChannelMediaResource(Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf?raw=true)
+  * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf?raw=true)
