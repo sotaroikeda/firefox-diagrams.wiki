@@ -26,5 +26,6 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
   * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
 * content/media
+  * [nsBuiltinDecoder's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_01.pdf?raw=true)
   * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf?raw=true)
   * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf?raw=true)
