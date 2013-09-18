@@ -23,6 +23,8 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## gfx
 * gfx/layers
+  * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf?raw=true)
+* gfx/layers
   * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf?raw=true)
 
 ## media
