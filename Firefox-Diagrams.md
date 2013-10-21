@@ -41,5 +41,5 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf?raw=true)
 
 ## others
-  * [ANativeWindow diagrams(b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf?raw=true)
+* [ANativeWindow diagrams(b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf?raw=true)
 * [Android Diagrams](https://github.com/sotaroikeda/android-diagrams/wiki/Android-Diagrams)
