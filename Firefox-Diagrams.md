@@ -38,6 +38,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_01.pdf?raw=true)
   * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_1.pdf?raw=true)
   * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf?raw=true)
+  * [nsAudioStream (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_2.pdf?raw=true)
   * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf?raw=true)
 
 ## mfbt
