@@ -30,6 +30,10 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 * gfx/layers
   * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf?raw=true)
 
+## widget
+* gonk/HwcComposer2D
+  * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D__FirefoxOS_1_4.pdf?raw=true)
+
 ## media
 * content/media/omx
   * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
