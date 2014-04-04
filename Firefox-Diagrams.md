@@ -22,11 +22,12 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
 
 ## gfx
-* gfx/layers
+* gfx/layers/LayerComposite
   * [ClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf?raw=true)
   * [SimpleClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SimpleClientTiledThebesLayer_FirefoxOS_1_4.pdf?raw=true)
   * [ClientThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf?raw=true)
   * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf?raw=true)
+* gfx/layers
   * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf?raw=true)
   * [AsyncCompositionManager (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncCompositionManager_FirefoxOS_1_4.pdf?raw=true)
 * gfx/layers/ipc
