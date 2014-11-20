@@ -22,7 +22,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [AsyncPanZoomController (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncPanZoomController_FirefoxOS_1_4.pdf?raw=true)
   * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf?raw=true)
 * gfx/layers/ipc
-  * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf)
+  * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf?raw=true)
   * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf?raw=true)
 
 ## widget
@@ -31,7 +31,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## media
 * dom/media/mediasource
-  * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_2_2.pdf?raw=true)
+  * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_2.pdf?raw=true)
 * content/media/omx
   * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
   * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
