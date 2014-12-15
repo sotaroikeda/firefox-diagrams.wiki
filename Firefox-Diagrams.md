@@ -66,6 +66,9 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 * screen
   * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
 
+## ipc
+* [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf?raw=true)
+
 ## mfbt
 * [WeakPtr (Firefox OS v1.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mfbt/WeakPtr_FirefoxOS_1_2.pdf?raw=truee)
 
