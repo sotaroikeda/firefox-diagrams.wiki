@@ -35,6 +35,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [MediaDecoderStateMachine's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_state_FirefoxOS_2_2.pdf?raw=true)
   * [MediaDecoder's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoder_state_FirefoxOS_2_2.pdf?raw=true)
   * [AudioSink (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_AudioSink_FirefoxOS_2_2.pdf?raw=true)
+  * [HTMLMediaElement::MozCaptureStream() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_HTMLMediaElement_MozCaptureStream_FirefoxOS_2_2.pdf?raw=true)
 * dom/media/mediasource
   * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_2.pdf?raw=true)
 * dom/media/fmp4
