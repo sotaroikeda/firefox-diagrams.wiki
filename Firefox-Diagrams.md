@@ -41,6 +41,8 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 * dom/media/fmp4
   * [MP4Decoder (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_MP4Reader_FirefoxOS_2_2.pdf?raw=true)
   * [EMEDecoderModule (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_EMEDecoderModule_Firefox_38.pdf?raw=true)
+* dom/media/eme
+  * [CDMProxy (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_CDMProxy_Firefox_38.pdf?raw=true)
 * content/media/omx
   * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
   * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
