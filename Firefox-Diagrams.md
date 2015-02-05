@@ -43,11 +43,11 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [EMEDecoderModule (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_EMEDecoderModule_Firefox_38.pdf?raw=true)
 * dom/media/eme
   * [CDMProxy (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_CDMProxy_Firefox_38.pdf?raw=true)
-* content/media/omx
+* content/media/omx (obsolete)
   * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
   * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
   * [OmxMediaResourceManager (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_OmxMediaResourceManager_FirefoxOS_1_1.pdf?raw=true)
-* content/media
+* content/media (obsolete)
   * [nsBuiltinDecoder's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_01.pdf?raw=true)
   * [nsBuiltinDecoder's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_1.pdf?raw=true)
   * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_01.pdf?raw=true)
