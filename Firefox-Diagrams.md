@@ -63,6 +63,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## dom
 * canvas 2d
+  * [CanvasRenderingContext2D (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_2.pdf?raw=true)
   * [CanvasRenderingContext2D (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_1.pdf?raw=true)
 * camera
   * [camera (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_2_1.pdf?raw=true)
