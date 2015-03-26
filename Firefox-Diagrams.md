@@ -47,6 +47,8 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [CDMProxy (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_CDMProxy_Firefox_38.pdf?raw=true)
 * dom/media/gmp
   * [GMPDecryptorParent (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_GMPDecryptorParent_Firefox_38.pdf?raw=true)
+* dom/media/omx
+  * [AudioOffloadPlayer (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/media/dom_media_omx_AudioOffloadPlayer_FirefoxOS_2_2.pdf)
 * dom/media/wmf
   * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf?raw=true)
 * content/media/omx (obsolete)
