@@ -27,8 +27,10 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf?raw=true)
 
 ## widget
+* widget
+  * [ScreenProxy (Firefox OS v2.2 gonk kk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/widget/widget_ScreenProxy_FirefoxOS_2_2.pdf)
 * gonk/HwcComposer2D
-  * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D__FirefoxOS_1_4.pdf?raw=true)
+  * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D_FirefoxOS_1_4.pdf?raw=true)
 
 ## media
 * dom/media/
