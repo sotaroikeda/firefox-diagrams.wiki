@@ -2,29 +2,29 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## overview
 * Architecture
-  * [Architecture overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf?raw=true)
+  * [Architecture overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf)
 * Application internal
-  * [Application internal overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf?raw=true)
+  * [Application internal overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf)
 * Platform software module structure
-  * [Platform software module structure (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf?raw=true)
+  * [Platform software module structure (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf)
 * Android (for comparison)
-  * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf?raw=true)
+  * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf)
 
 ## gfx
 * gfx/layers/LayerComposite
-  * [ClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf?raw=true)
-  * [SimpleClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SimpleClientTiledThebesLayer_FirefoxOS_1_4.pdf?raw=true)
-  * [ClientThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf?raw=true)
-  * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf?raw=true)
+  * [ClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf)
+  * [SimpleClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SimpleClientTiledThebesLayer_FirefoxOS_1_4.pdf)
+  * [ClientThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf)
+  * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf)
 * gfx/layers
-  * [PCompositor(Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_PCompositor_FirefoxOS_1_4.pdf?raw=true)
+  * [PCompositor(Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_PCompositor_FirefoxOS_1_4.pdf)
   * [AsyncCompositionManager (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncCompositionManager_FirefoxOS_1_4.pdf?raw=true)
-  * [AsyncPanZoomController (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncPanZoomController_FirefoxOS_1_4.pdf?raw=true)
-  * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf?raw=true)
-  * [D3D9SurfaceImage　(Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_D3D9SurfaceImage.pdf?raw=true)
+  * [AsyncPanZoomController (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncPanZoomController_FirefoxOS_1_4.pdf)
+  * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf)
+  * [D3D9SurfaceImage　(Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_D3D9SurfaceImage.pdf)
 * gfx/layers/ipc
-  * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf?raw=true)
-  * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf?raw=true)
+  * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf)
+  * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf)
 
 ## widget
 * widget
