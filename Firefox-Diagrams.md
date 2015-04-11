@@ -13,7 +13,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 ## gfx
 * gfx/layers/LayerComposite
   * [ClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf)
-  * [SimpleClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SimpleClientTiledThebesLayer_FirefoxOS_1_4.pdf)
+  * [SimpleClientTiledThebesLayer (Firefox OS v1.4 gonk) (obsolete)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SimpleClientTiledThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf)
 * gfx/layers
