@@ -28,66 +28,67 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## widget
 * widget
+  * [nsWindow (Firefox OS v2.2 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_nsWindow_FirefoxOS_2_2.pdf)
   * [ScreenProxy (Firefox OS v2.2 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/widget/widget_ScreenProxy_FirefoxOS_2_2.pdf)
 * gonk/HwcComposer2D
-  * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D_FirefoxOS_1_4.pdf?raw=true)
+  * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D_FirefoxOS_1_4.pdf)
 
 ## media
 * dom/media/
-  * [MediaDecoderStateMachine (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_2.pdf?raw=true)
-  * [MediaDecoderStateMachine's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_state_FirefoxOS_2_2.pdf?raw=true)
-  * [MediaDecoder's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoder_state_FirefoxOS_2_2.pdf?raw=true)
+  * [MediaDecoderStateMachine (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_2.pdf)
+  * [MediaDecoderStateMachine's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_state_FirefoxOS_2_2.pdf)
+  * [MediaDecoder's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoder_state_FirefoxOS_2_2.pdf)
   * [MediaManager (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaManager_FirefoxOS_2_2.pdf)
-  * [AudioSink (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_AudioSink_FirefoxOS_2_2.pdf?raw=true)
-  * [HTMLMediaElement::MozCaptureStream() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_HTMLMediaElement_MozCaptureStream_FirefoxOS_2_2.pdf?raw=true)
+  * [AudioSink (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_AudioSink_FirefoxOS_2_2.pdf)
+  * [HTMLMediaElement::MozCaptureStream() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_HTMLMediaElement_MozCaptureStream_FirefoxOS_2_2.pdf)
 * dom/media/mediasource
-  * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_2.pdf?raw=true)
+  * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_2.pdf)
 * dom/media/fmp4
-  * [MP4Decoder (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_MP4Reader_FirefoxOS_2_2.pdf?raw=true)
-  * [WMFDecoderModule (Firefox 39)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_WMFDecoderModule_Firefox_39.pdf?raw=true)
-  * [EMEDecoderModule (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_EMEDecoderModule_Firefox_38.pdf?raw=true)
+  * [MP4Decoder (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_MP4Reader_FirefoxOS_2_2.pdf)
+  * [WMFDecoderModule (Firefox 39)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_WMFDecoderModule_Firefox_39.pdf)
+  * [EMEDecoderModule (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_EMEDecoderModule_Firefox_38.pdf)
 * dom/media/eme
-  * [CDMProxy (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_CDMProxy_Firefox_38.pdf?raw=true)
+  * [CDMProxy (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_CDMProxy_Firefox_38.pdf)
 * dom/media/gmp
-  * [GMPDecryptorParent (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_GMPDecryptorParent_Firefox_38.pdf?raw=true)
+  * [GMPDecryptorParent (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_GMPDecryptorParent_Firefox_38.pdf)
 * dom/media/omx
   * [AudioOffloadPlayer (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/media/dom_media_omx_AudioOffloadPlayer_FirefoxOS_2_2.pdf)
 * dom/media/wmf
-  * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf?raw=true)
+  * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf)
 * content/media/omx (obsolete)
-  * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf?raw=true)
-  * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf?raw=true)
-  * [OmxMediaResourceManager (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_OmxMediaResourceManager_FirefoxOS_1_1.pdf?raw=true)
+  * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf)
+  * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf)
+  * [OmxMediaResourceManager (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_OmxMediaResourceManager_FirefoxOS_1_1.pdf)
 * content/media (obsolete)
-  * [nsBuiltinDecoder's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_01.pdf?raw=true)
-  * [nsBuiltinDecoder's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_1.pdf?raw=true)
-  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_01.pdf?raw=true)
-  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_1.pdf?raw=true)
-  * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf?raw=true)
-  * [nsAudioStream (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_2.pdf?raw=true)
-  * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf?raw=true)
+  * [nsBuiltinDecoder's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_01.pdf)
+  * [nsBuiltinDecoder's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_1.pdf)
+  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_01.pdf)
+  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_1.pdf)
+  * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf)
+  * [nsAudioStream (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_2.pdf)
+  * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf)
 
 ## dom
 * canvas 2d
-  * [CanvasRenderingContext2D (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_2.pdf?raw=true)
-  * [CanvasRenderingContext2D (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_1.pdf?raw=true)
+  * [CanvasRenderingContext2D (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_2.pdf)
+  * [CanvasRenderingContext2D (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_1.pdf)
 * camera
-  * [camera (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_2_1.pdf?raw=true)
-  * [camera (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_1.pdf?raw=true)
-  * [camera (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_01.pdf?raw=true)
-  * [DOMCameraPreview (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf?raw=true)
-  * [DOMCameraPreview (Firefox OS v1.00 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_00.pdf?raw=true)
+  * [camera (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_2_1.pdf)
+  * [camera (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_1.pdf)
+  * [camera (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_1_01.pdf)
+  * [DOMCameraPreview (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf)
+  * [DOMCameraPreview (Firefox OS v1.00 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_00.pdf)
 * audiochannel
-  * [AudioChannelService (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf?raw=true)
+  * [AudioChannelService (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf)
 * screen
-  * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf?raw=true)
+  * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf)
 
 ## ipc
-* [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf?raw=true)
+* [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
 
 ## mfbt
-* [WeakPtr (Firefox OS v1.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mfbt/WeakPtr_FirefoxOS_1_2.pdf?raw=truee)
+* [WeakPtr (Firefox OS v1.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mfbt/WeakPtr_FirefoxOS_1_2.pdf)
 
 ## others
-* [ANativeWindow diagrams (b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf?raw=true)
+* [ANativeWindow diagrams (b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf)
 * [Android Diagrams](https://github.com/sotaroikeda/android-diagrams/wiki/Android-Diagrams)
