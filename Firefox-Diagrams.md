@@ -24,6 +24,8 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 * gfx/layers/ipc
   * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf)
   * [ImageBridge (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_1_2.pdf)
+* gfx/thebes
+  * [VsyncSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_VsyncSource_FirefoxOS_2_2.pdf)
 
 ## widget
 * widget
