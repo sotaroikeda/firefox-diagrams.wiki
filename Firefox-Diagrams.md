@@ -68,6 +68,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf)
 
 ## dom
+* base
 * canvas 2d
   * [CanvasRenderingContext2D (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_2.pdf)
   * [CanvasRenderingContext2D (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_1.pdf)
