@@ -30,6 +30,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 ## widget
 * widget
   * [nsWindow (Firefox OS v2.2 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_nsWindow_FirefoxOS_2_2.pdf)
+  * [GonkDisplayJB (Firefox OS v3.0 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_GonkDisplayJB_FirefoxOS_3_0.pdf)
   * [ScreenProxy (Firefox OS v2.2 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/widget/widget_ScreenProxy_FirefoxOS_2_2.pdf)
 * gonk/HwcComposer2D
   * [HwcComposer2D (Firefox OS v1.4 gonk JB)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_HwcComposer2D_FirefoxOS_1_4.pdf)
