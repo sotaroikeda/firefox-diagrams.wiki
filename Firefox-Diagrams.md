@@ -55,17 +55,11 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [GMPDecryptorParent (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_GMPDecryptorParent_Firefox_38.pdf)
 * dom/media/omx
   * [AudioOffloadPlayer (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/media/dom_media_omx_AudioOffloadPlayer_FirefoxOS_2_2.pdf)
+* dom/media/systemservices
+  * [MediaSystemResourceManager (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSystemResourceManager_FirefoxOS_2_5.pdf)
 * dom/media/wmf
   * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf)
-* content/media/omx (obsolete)
-  * [nsMediaOmxDecoder (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_1.pdf)
-  * [nsMediaOmxDecoder (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_nsMediaOmxDecoder_FirefoxOS_1_01.pdf)
-  * [OmxMediaResourceManager (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_omx_OmxMediaResourceManager_FirefoxOS_1_1.pdf)
 * content/media (obsolete)
-  * [nsBuiltinDecoder's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_01.pdf)
-  * [nsBuiltinDecoder's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoder_state_FirefoxOS_1_1.pdf)
-  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_01.pdf)
-  * [nsBuiltinDecoderStateMachine's state (Firefox OS v1.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsBuiltinDecoderStateMachine_state_FirefoxOS_1_1.pdf)
   * [ChannelMediaResource (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_ChannelMediaResource_FirefoxOS_1_01.pdf)
   * [nsAudioStream (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_2.pdf)
   * [nsAudioStream (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/content_media_nsAudioStream_FirefoxOS_1_01.pdf)
