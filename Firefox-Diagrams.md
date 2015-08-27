@@ -19,6 +19,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [AsyncPanZoomController (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncPanZoomController_FirefoxOS_1_4.pdf)
   * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf)
   * [D3D9SurfaceImage　(Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_D3D9SurfaceImage.pdf)
+* gfx/layers(obsolete)
   * [ClientTiledThebesLayer(obsolete) (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer(obsolete) (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer(obsolete) (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf)
