@@ -12,6 +12,8 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## gfx
 * gfx/layers/LayerComposite
+  * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
+  * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
   * [ClientTiledThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientTiledThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_4.pdf)
   * [ClientThebesLayer (Firefox OS v1.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ClientThebesLayer_FirefoxOS_1_2.pdf)
