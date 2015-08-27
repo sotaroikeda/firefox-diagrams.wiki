@@ -11,8 +11,6 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf)
 
 ## gfx
-* gfx/layers/LayerComposite
-
 * gfx/layers
   * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
   * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
