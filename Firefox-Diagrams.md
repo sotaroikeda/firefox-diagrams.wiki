@@ -41,6 +41,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 ## media
 * dom/media/
   * [MediaFormatReader (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaFormatReader_FirefoxOS_2_5.pdf)
+  * [MediaDecoderStateMachine (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_5.pdf)
   * [MediaDecoderStateMachine (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_2.pdf)
   * [MediaDecoderStateMachine's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_state_FirefoxOS_2_2.pdf)
   * [MediaDecoder's state (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoder_state_FirefoxOS_2_2.pdf)
