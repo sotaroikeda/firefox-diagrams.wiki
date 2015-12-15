@@ -12,7 +12,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 
 ## gfx
 * gfx overview
-  * [Firefox OS Graphics inside pdf(gecko 45)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/Firefox_OS_Graphics_inside_gecko45.pdf)
+  * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
 * gfx/layers
   * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
   * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
