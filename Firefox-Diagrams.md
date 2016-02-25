@@ -94,9 +94,6 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
 ## ipc
 * [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
 
-## mfbt
-* [WeakPtr (Firefox OS v1.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mfbt/WeakPtr_FirefoxOS_1_2.pdf)
-
 ## others
 * [ANativeWindow diagrams (b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf)
 * [Android Diagrams](https://github.com/sotaroikeda/android-diagrams/wiki/Android-Diagrams)
