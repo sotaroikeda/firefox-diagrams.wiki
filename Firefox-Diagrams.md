@@ -1,4 +1,4 @@
-Followings are diagrams that I wrote to complement my memory. Right now almost all diagrams are about Firefox OS(gonk).
+Followings are diagrams that I wrote to complement my memory.
 
 ## overview
 * Architecture
