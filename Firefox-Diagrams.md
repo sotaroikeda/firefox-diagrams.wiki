@@ -20,6 +20,7 @@ Followings are diagrams that I wrote to complement my memory. Right now almost a
   * [AsyncCompositionManager (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncCompositionManager_FirefoxOS_2_5.pdf)
   * [AsyncPanZoomController (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AsyncPanZoomController_FirefoxOS_2_5.pdf)
   * [CompositingRenderTargetOGL (Firefox OS v1.4 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_CompositingRenderTargetOGL_1_4.pdf)
+  * [AndroidSurfaceTextureData (Firefox 47 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_AndroidSurfaceTextureData_47.pdf)
   * [D3D9SurfaceImage　(Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_D3D9SurfaceImage.pdf)
 * gfx/layers/ipc
   * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf)
