@@ -27,6 +27,7 @@
   * [gfxDWriteFontList (Firefox 50 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxDWriteFontList_50.pdf)
   * [gfxGDIFontList (Firefox 50 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxGDIFontList_50.pdf)
   * [gfxFcPlatformFontList (Firefox 50 Linux)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxFcPlatformFontList_50.pdf)
+  * [gfxFT2FontList (Firefox 50 Android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxFT2FontList_50.pdf)
 
 ## widget
 * widget
