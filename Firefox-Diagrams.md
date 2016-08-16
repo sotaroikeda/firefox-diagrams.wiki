@@ -26,6 +26,7 @@
   * [VsyncSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_VsyncSource_FirefoxOS_2_5.pdf)
   * [gfxDWriteFontList (Firefox 50 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxDWriteFontList_50.pdf)
   * [gfxGDIFontList (Firefox 50 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxGDIFontList_50.pdf)
+  * [gfxFcPlatformFontList (Firefox 50 Linux)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_gfxFcPlatformFontList_50.pdf)
 
 ## widget
 * widget
