@@ -88,6 +88,7 @@
 
 ## mobile
 * [GeckoView (Firefox android 47)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoView_47.pdf)
+* [AsyncCodec (Firefox android 51)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_AsyncCodec.pdf)
 
 ## ipc
 * [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
