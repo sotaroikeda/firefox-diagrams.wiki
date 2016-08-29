@@ -94,6 +94,6 @@
 * [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
 
 ## others
-* [Servo Diagrams](https://github.com/sotaroikeda/servo-diagrams/wiki)
+* [Servo Diagrams](https://github.com/sotaroikeda/servo-diagrams/wiki/Servo-Diagrams)
 * [Android Diagrams](https://github.com/sotaroikeda/android-diagrams/wiki/Android-Diagrams)
 * [ANativeWindow diagrams (b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf)
