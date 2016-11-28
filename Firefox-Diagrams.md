@@ -11,6 +11,9 @@
 ## gfx
 * gfx overview
   * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
+
+  * [gfx video playback and rendering overview(gecko 53)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_53.pdf)
+
 * gfx/layers
   * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
   * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
