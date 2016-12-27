@@ -1,18 +1,10 @@
-## overview
-* Architecture
-  * [Architecture overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/Firefox_OS_architecture_diagram_FirefoxOS_1_1.pdf)
-* Application internal
-  * [Application internal overview (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/applicaton_internal_overview_FirefoxOS_1_1.pdf)
-* Platform software module structure
-  * [Platform software module structure (Firefox OS v1.1)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Firefox_OS_1_1.pdf)
-* Android (for comparison)
-  * [Platform software module structure (Android ICS)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_overview/software_module_structure_Android_ICS.pdf)
-
 ## gfx
 * gfx overview
   * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
   * [gfx video playback and rendering overview(gecko 53)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_53.pdf)
 
+* gfx/ipc
+  * [GPUProcessManager (Firefox 53 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_53.pdf)
 * gfx/layers
   * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
   * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
