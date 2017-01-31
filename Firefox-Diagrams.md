@@ -43,7 +43,6 @@
   * [MediaRecorder (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaRecorder_FirefoxOS_2_5.pdf)
   * [MediaManager (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaManager_FirefoxOS_2_2.pdf)
   * [AudioSink (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_AudioSink_FirefoxOS_2_2.pdf)
-  * [DOMHwMediaStream (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_DOMHwMediaStream_FirefoxOS_2_5.pdf)
   * [HTMLMediaElement::MozCaptureStream() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_HTMLMediaElement_MozCaptureStream_FirefoxOS_2_2.pdf)
 * dom/media/ipc
   * [VideoDecoderManager (Firefox 54)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_VideoDecoderManager_54.pdf)
