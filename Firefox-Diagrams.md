@@ -45,7 +45,7 @@
   * [AudioSink (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_AudioSink_FirefoxOS_2_2.pdf)
   * [HTMLMediaElement::MozCaptureStream() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_HTMLMediaElement_MozCaptureStream_FirefoxOS_2_2.pdf)
 * dom/media/ipc
-  * [VideoDecoderManager (Firefox 54)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_VideoDecoderManager_54.pdf)
+  * [VideoDecoderManager (Firefox 54 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_VideoDecoderManager_54.pdf)
 * dom/media/mediasource
   * [MediaSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_5.pdf)
   * [MediaSource (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_2.pdf)
