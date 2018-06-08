@@ -3,6 +3,8 @@
   * [gfx video playback and rendering overview(gecko 53)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_53.pdf)
   * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
 
+* gfx/WebRender
+  * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
 * gfx/angle
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
   * [ShaderD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ShaderD3D_61.pdf)
