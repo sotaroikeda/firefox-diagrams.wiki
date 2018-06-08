@@ -3,11 +3,11 @@
   * [gfx video playback and rendering overview(gecko 53)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_53.pdf)
   * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
 
+* gfx/ipc
+  * [GPUProcessManager (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_62.pdf)
+
 * gfx/WebRender
   * [WrProgramCache (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_webrender_bindings_WrProgramCache_62.pdf)
-
-* gfx/ipc
-  * [GPUProcessManager (Firefox 53 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_53.pdf)
 
 * gfx/angle
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
