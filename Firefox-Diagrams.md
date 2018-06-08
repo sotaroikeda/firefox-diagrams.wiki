@@ -5,12 +5,14 @@
 
 * gfx/WebRender
   * [WrProgramCache (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_webrender_bindings_WrProgramCache_62.pdf)
+
+* gfx/ipc
+  * [GPUProcessManager (Firefox 53 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_53.pdf)
+
 * gfx/angle
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
   * [ShaderD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ShaderD3D_61.pdf)
 
-* gfx/ipc
-  * [GPUProcessManager (Firefox 53 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_53.pdf)
 * gfx/layers
   * [MultiTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_MultiTiledContentClient_2_5.pdf)
   * [SingleTiledContentClient (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_SingleTiledContentClient_2_5.pdf)
