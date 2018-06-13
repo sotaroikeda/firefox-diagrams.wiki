@@ -6,7 +6,7 @@
 * gfx/ipc
   * [GPUProcessManager (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_62.pdf)
 
-* gfx/WebRender
+* gfx/webrender
   * [PWebRenderBridge (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_PWebRenderBridge_62.pdf)
   * [WrProgramCache (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_webrender_bindings_WrProgramCache_62.pdf)
 
