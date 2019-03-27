@@ -94,7 +94,7 @@
   * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf)
 
 ## mobile
-* [GeckoView (Firefox android 47)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoView_47.pdf)
+* [GeckoSession (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
 * [AsyncCodec (Firefox android 51)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_AsyncCodec.pdf)
 
 ## ipc
