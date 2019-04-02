@@ -96,7 +96,6 @@
 ## mobile
 * [GeckoSession (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
 * [SurfaceAllocatorService (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_SurfaceAllocatorService_68.pdf)
-* [AsyncCodec (Firefox android 51)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_AsyncCodec.pdf)
 
 ## ipc
 * [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
