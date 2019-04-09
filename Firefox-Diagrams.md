@@ -77,6 +77,7 @@
 
 ## mobile
 * [GeckoSession (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
+* [GeckoProcessManager (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoProcessManager_68.pdf)
 * [SurfaceAllocatorService (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_SurfaceAllocatorService_68.pdf)
 * [CodecProxy (gecko android 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_CodecProxy_68.pdf)
 
