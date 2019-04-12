@@ -59,7 +59,6 @@
 * base
   * [Element.requestFullscreen() (Firefox 51)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_Element_requestFullscreen_51.pdf)
   * [window.open() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_window_open_FirefoxOS_2_2.pdf)
-  * [RemotePermissionRequest (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_base_RemotePermissionRequest_FirefoxOS_2_5.pdf)
 * canvas 2d
   * [CanvasRenderingContext2D (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_FirefoxOS_2_5.pdf)
 * camera
