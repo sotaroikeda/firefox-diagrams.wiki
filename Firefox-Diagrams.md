@@ -67,6 +67,7 @@
 * [GeckoProcessManager (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoProcessManager_68.pdf)
 * [SurfaceAllocatorService (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_SurfaceAllocatorService_68.pdf)
 * [CodecProxy (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_CodecProxy_68.pdf)
+* [ScreenHelperAndroid (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_ScreenHelperAndroid_68.pdf)
 
 ## ipc
 * [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
