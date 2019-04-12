@@ -45,9 +45,6 @@
   * [VideoDecoderManager (Firefox 54 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_VideoDecoderManager_54.pdf)
 * dom/media/mediasource
   * [MediaSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSource_FirefoxOS_2_5.pdf)
-* dom/media/fmp4
-  * [WMFDecoderModule (Firefox 39)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_WMFDecoderModule_Firefox_39.pdf)
-  * [EMEDecoderModule (Firefox 38)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_fmp4_EMEDecoderModule_Firefox_38.pdf)
 * dom/media/omx
   * [AudioOffloadPlayer (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/media/dom_media_omx_AudioOffloadPlayer_FirefoxOS_2_2.pdf)
 * dom/media/systemservices
