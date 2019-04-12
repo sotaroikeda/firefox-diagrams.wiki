@@ -69,8 +69,6 @@
   * [FMRadioService (Firefox OS v2.5 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_media_FMRadioService_FirefoxOS_2_5.pdf)
 * audiochannel
   * [AudioChannelService (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf)
-* screen
-  * [screen (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_screen_FirefoxOS_1_01.pdf)
 
 ## mobile
 * [GeckoSession (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
