@@ -8,7 +8,7 @@
 
 * gfx/webrender
   * [PWebRenderBridge (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_PWebRenderBridge_62.pdf)
-  * [WrProgramCache (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_webrender_bindings_WrProgramCache_62.pdf)
+  * [WrProgramCache (Firefox 68 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_webrender_bindings_WrProgramCache_68.pdf)
 
 * gfx/angle
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
