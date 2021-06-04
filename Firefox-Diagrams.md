@@ -24,6 +24,11 @@
 * gfx/thebes
   * [VsyncSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_VsyncSource_FirefoxOS_2_5.pdf)
 
+## dom
+* canvas
+  * [WebGL (Firefox 91)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_WebGL_91.pdf)
+  * [CanvasRenderingContext2D (Firefox 91)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_91.pdf)
+
 ## widget
 * widget
   * [nsWindow (Firefox OS v2.2 gonk KK)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_nsWindow_FirefoxOS_2_2.pdf)
@@ -52,26 +57,6 @@
   * [MediaSystemResourceManager (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSystemResourceManager_FirefoxOS_2_5.pdf)
 * dom/media/wmf
   * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf)
-
-## dom
-* base
-  * [Element.requestFullscreen() (Firefox 51)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_Element_requestFullscreen_51.pdf)
-  * [window.open() (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_window_open_FirefoxOS_2_2.pdf)
-* camera
-  * [camera (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_FirefoxOS_2_1.pdf)
-  * [DOMCameraPreview (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_camera_DOMCameraPreview_FirefoxOS_1_01.pdf)
-* audiochannel
-  * [AudioChannelService (Firefox OS v1.01 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_audiochannel_AudioChannelService_FirefoxOS_1_01.pdf)
-
-## mobile
-* [GeckoSession (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
-* [GeckoProcessManager (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoProcessManager_68.pdf)
-* [SurfaceAllocatorService (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_SurfaceAllocatorService_68.pdf)
-* [CodecProxy (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_CodecProxy_68.pdf)
-* [ScreenHelperAndroid (gecko 68 android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_ScreenHelperAndroid_68.pdf)
-
-## ipc
-* [PBackground (Firefox OS v2.2)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/ipc/ipc_PBackground_FirefoxOS_2_2.pdf)
 
 ## others
 * [Servo Diagrams](https://github.com/sotaroikeda/servo-diagrams/wiki/Servo-Diagrams)
