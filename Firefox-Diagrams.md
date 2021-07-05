@@ -27,6 +27,7 @@
 ## dom
 * canvas
   * [WebGL (Firefox 91)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_WebGL_91.pdf)
+  * [WebGPU (Firefox 91)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_WebGPU_91.pdf)
   * [CanvasRenderingContext2D (Firefox 91)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_CanvasRenderingContext2D_91.pdf)
 
 ## widget
