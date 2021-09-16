@@ -56,6 +56,6 @@
   * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf)
 
 ## others
-* [Servo Diagrams](https://github.com/sotaroikeda/servo-diagrams/wiki/Servo-Diagrams)
+* [Chromium Diagrams] (https://github.com/sotaroikeda/chromium-diagrams/wiki/Chromium-diagrams)
 * [Android Diagrams](https://github.com/sotaroikeda/android-diagrams/wiki/Android-Diagrams)
 * [ANativeWindow diagrams (b2g and android)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/_etc/b2g%20and%20android%20ANativeWindow's%20diagrams.pdf)
