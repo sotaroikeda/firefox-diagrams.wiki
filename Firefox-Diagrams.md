@@ -39,6 +39,7 @@
   * [GeckoSession (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoSession_68.pdf)
   * [SurfaceAllocatorService (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_SurfaceAllocatorService_68.pdf)
   * [ScreenHelperAndroid (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_ScreenHelperAndroid_68.pdf)
+  * [CodecProxy (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_CodecProxy_68.pdf)
 
 ## media
 * dom/media/
