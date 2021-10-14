@@ -34,6 +34,10 @@
 * widget
   * [WinWindowOcclusionTracker (work in progress, Firefox 94)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/widget/widget_WinWindowOcclusionTracker_94.pdf)
 
+## mobile
+* mobile
+  * [GeckoProcessManager (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_GeckoProcessManager_68.pdf)
+
 ## media
 * dom/media/
   * [MediaFormatReader (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaFormatReader_FirefoxOS_2_5.pdf)
