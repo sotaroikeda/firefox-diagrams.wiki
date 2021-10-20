@@ -13,8 +13,6 @@
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
   * [ShaderD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ShaderD3D_61.pdf)
 
-* gfx/layers/ipc
-  * [ImageBridge (Firefox OS v2.1 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ImageBridge_FirefoxOS_2_1.pdf)
 * gfx/thebes
   * [VsyncSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_VsyncSource_FirefoxOS_2_5.pdf)
 
