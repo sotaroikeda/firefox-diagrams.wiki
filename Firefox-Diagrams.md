@@ -1,8 +1,6 @@
 ## gfx
 * gfx overview
   * [gfx video playback and rendering with WebRender overview(gecko 79)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_with_WebRender_79.pdf)
-  * [gfx video playback and rendering with compositor overview(gecko 53)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_53.pdf)
-  * [Firefox OS Graphics inside(gecko 45)](http://www.slideshare.net/SotaroIkeda1/firefox-os-graphics-inside)
 
 * gfx/ipc
   * [GPUProcessManager (Firefox 62 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_GPUProcessManager_62.pdf)
