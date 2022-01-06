@@ -35,6 +35,7 @@
 
 ## media
 * dom/media/
+  * [WMFVideoMFTManager (Firefox 97 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_WMFVideoMFTManager_97.pdf)
   * [MediaFormatReader (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaFormatReader_FirefoxOS_2_5.pdf)
   * [MediaDecoderStateMachine (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_5.pdf)
   * [MediaDecoderStateMachine (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_2.pdf)
