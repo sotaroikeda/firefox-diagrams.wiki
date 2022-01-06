@@ -34,8 +34,9 @@
   * [CodecProxy (Firefox 68)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/mobile/mobile_CodecProxy_68.pdf)
 
 ## media
-* dom/media/
+* dom/media/wmf
   * [WMFVideoMFTManager (Firefox 97 Win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_WMFVideoMFTManager_97.pdf)
+* dom/media/
   * [MediaFormatReader (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaFormatReader_FirefoxOS_2_5.pdf)
   * [MediaDecoderStateMachine (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_5.pdf)
   * [MediaDecoderStateMachine (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaDecoderStateMachine_FirefoxOS_2_2.pdf)
@@ -50,8 +51,6 @@
   * [AudioOffloadPlayer (Firefox OS v2.2 gonk)](https://github.com/sotaroikeda/firefox-diagrams/raw/master/media/dom_media_omx_AudioOffloadPlayer_FirefoxOS_2_2.pdf)
 * dom/media/systemservices
   * [MediaSystemResourceManager (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_MediaSystemResourceManager_FirefoxOS_2_5.pdf)
-* dom/media/wmf
-  * [WMFReader (Firefox 38 windows)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/media/dom_media_wmf_WMFReader_Firefox_38.pdf)
 
 ## others
 * [Chromium Diagrams](https://github.com/sotaroikeda/chromium-diagrams/wiki/Chromium-diagrams)
