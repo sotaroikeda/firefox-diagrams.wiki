@@ -1,5 +1,6 @@
 ## gfx
 * gfx overview
+  * [vsync handling overview(gecko 138 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_Vsync_win_138.pdf)
   * [gfx video playback and rendering with WebRender overview(gecko 79)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gecko_gfx_video_with_WebRender_79.pdf)
 
 * gfx/ipc
