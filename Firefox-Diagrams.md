@@ -14,9 +14,6 @@
   * [ProgramD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ProgramD3D_61.pdf)
   * [ShaderD3D (Firefox 61 win)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_ANGLE_ShaderD3D_61.pdf)
 
-* gfx/thebes
-  * [VsyncSource (Firefox OS v2.5 gonk)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/gfx/gfx_VsyncSource_FirefoxOS_2_5.pdf)
-
 ## dom
 * canvas
   * [WebGL (Firefox 111)](https://github.com/sotaroikeda/firefox-diagrams/blob/master/dom/dom_canvas_WebGL_111.pdf)
